@@ -11,3 +11,7 @@
 ![](https://github.com/Priority-At-Next-Intersection/Corner_Detection/blob/master/result/Harris/result%20mode%202%20r%205.png)
 
 **In mode 2, every window can only have one corner! so some corners of castle is lost. But result of mode 2 is distributed equally in the whole picture.**
+
+**Share My Life with you**
+
+![](https://github.com/Priority-At-Next-Intersection/Corner_Detection/blob/master/result/Harris/Building.png?raw=true)
